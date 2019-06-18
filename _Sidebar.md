@@ -1,4 +1,4 @@
-1)	Logiciels requis
+1)	Installation
 2)	Assemblage des différents axes 
 3)	Partie électronique : branchements 
 4)	Remerciements
