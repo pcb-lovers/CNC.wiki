@@ -13,9 +13,5 @@ L’étape suivante n’est pas primordiale, elle est là juste pour vous famili
 
 Accrochez un bout de scotch sur votre moteur pour que vous puissiez voir la rotation
 Entrez le G-code suivant (instruction) : G00 X10
-Votre moteur tourne ? COOL 
+Votre moteur tourne ?   COOL 
 
-On peut passer à la configuration des paramètres :
-Rentrez le G-code suivant : $$
-Une liste de données va s’afficher sur votre écran, ce sont les paramètres réglables.
-On y reviendra plus tard.
