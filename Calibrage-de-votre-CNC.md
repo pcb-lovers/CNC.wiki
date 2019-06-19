@@ -1,8 +1,10 @@
 On peut passer à la configuration des paramètres :
 
 Rentrez le G-code suivant : $$
+
 Une liste de données va s’afficher sur votre écran, ce sont les paramètres réglables.
 Pour changer une valeur, rentré $(indice)=(valeur souhaitée). 
+
 Exemple : $--=--
 
 Voici les paramètres que nous avons utilisé pour le calibrage de notre CNC :
