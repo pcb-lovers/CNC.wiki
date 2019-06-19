@@ -1,3 +1,12 @@
+--> $100, $101 and $102 – [X,Y,Z] steps/mm
+Pas de vis M8 : 
+http://www.abms.ca/Technique/Filetages_des_boulons.pdf
+The steps/mm can then be calculated like this: 
+steps_per_mm = (steps_per_revolution*microsteps)/mm_per_rev
+
+
+https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#100-101-and-102--xyz-stepsmm
+
 On peut passer à la configuration des paramètres :
 
 Rentrez le G-code suivant : $$
