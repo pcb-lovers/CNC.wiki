@@ -4,7 +4,7 @@ Rentrez le G-code suivant : $$
 
 Une liste de données va s’afficher sur votre écran, ce sont les paramètres réglables.
 
-Pour changer une valeur, rentré $(indice)=(valeur souhaitée). 
+Pour changer une valeur, tapé $ indice = valeur souhaitée. 
 
 Exemple : $--=--
 
