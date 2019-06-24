@@ -13,7 +13,7 @@ Et aussi pour vérifier que tout est bon pour le moment.
 
 Veillez à bien avoir votre plan de travail au centre de votre CNC. Entrez le G-code suivant (instruction) : G00 X10
 
-Votre broche se déplace vers la droite ? Si oui, COOL. Si non, vérifiez le bon branchement des fils de prototypage et que vous avez pas sauté d'étape. 
+Votre crayon ou stylo se déplace vers la droite ? Si oui, COOL. Si non, vérifiez le bon branchement des fils de prototypage et que vous avez pas sauté d'étape. 
 
 On peut passer à la configuration des paramètres :
 rentrez le G-code suivant : $$
