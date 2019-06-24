@@ -15,6 +15,6 @@ Comme ça lorsque vous usinerez l'axe Z s'adaptera aux discontinuités de votre 
 C'est pour ça que vous avez fait le branchement précèdent, lorsqu'il y aura contact votre Z arrêtera de descendre. 
 
 Dans "Pre-Run", cliqué sur "Auto-Fill, sélectionné le pas de votre palpage.
-Pour avoir une bonne marge, mettez a 1 le "start Probing at" et à -1 le "Max Negative Z".
+Pour avoir une bonne marge, mettez a -1 le "start Probing at" pour l'axe X et l'axe Y,  et à -1 le "Max Negative Z".
 
 
