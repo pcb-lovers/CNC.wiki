@@ -11,7 +11,7 @@ Compiler puis téléverser sur votre carte.
 Une fois le téléversement terminé, cliqué sur le moniteur de série qui se trouve en haut à droite.
 L’étape suivante n’est pas primordiale, elle est là juste pour vous familiariser avec le logiciel et les instructions que vous allez lui envoyé.
 
-Accrochez un bout de scotch sur votre moteur pour que vous puissiez voir la rotation.
+Accrochez un bout de scotch sur un de vos moteur pour que vous puissiez voir la rotation.
 
 Entrez le G-code suivant (instruction) : G00 X10
 
