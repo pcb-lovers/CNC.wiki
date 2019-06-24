@@ -1,13 +1,7 @@
 Sur ChiliPeppr, ouvrez un G-code quelconque.
-Remplacer votre crayon à papier par votre dremel, gardé l'ensemble éteint pour le moment.
+Remplacer votre crayon à papier par votre broche, gardé l'ensemble éteint pour le moment.
 Prenez 2 fils de prototypages et 2 pinces crocodiles. Reliez-les. Branchez les fils dans la partie "probe" de votre carte sur les pins "GND" et "Signal".
-
-
- 
-
-
-
- 
+Accrochez les pinces crocodiles sur le PCB vierge et sur le bout de votre broche.
 
 Sur votre PCB vierge préalablement monté, il y a sans doute au niveau microscopique des discontinuités, ce n'est pas tout a fait lisse, cela empêchera un bon usinage.
 Pour contrer ce problème on fera un palpage. 
