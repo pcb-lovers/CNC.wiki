@@ -1,8 +1,9 @@
 Sur ChiliPeppr, ouvrez un G-code quelconque.
 Remplacer votre crayon à papier par votre dremel, gardé l'ensemble éteint pour le moment.
-Prenez 2 fils de prototypages et 2 pinces crocodiles.
-Faites le branchement suivant : 
--photo 
+Prenez 2 fils de prototypages et 2 pinces crocodiles. Reliez-les. Branchez les fils dans la partie "probe" de votre carte sur les pins "GND" et "Signal".
+
+
+ 
 
 
 
