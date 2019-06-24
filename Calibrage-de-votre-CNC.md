@@ -1,3 +1,37 @@
+Tout d’abord installer l’ IDE Arduino et télécharger le code grbl. une fois le dossier téléchargé, décompressé le, puis déplacer le dans le sous-dossier « libraries » du dossier Arduino installé sur votre disque dur.
+Le lien se trouve ci-dessous :
+
+http://www.mediafire.com/file/wxsy99vzdu6dlvg/MIGRBL.zip
+
+
+
+Lancez l’IDE Arduino
+Sur Arduino, aller dans l’onglet  fichier -> exemples -> MIGRBL -> grblupload.
+Compiler puis téléverser sur votre carte.
+
+Une fois le téléversement terminé, cliqué sur le moniteur de série qui se trouve en haut à droite.
+L’étape suivante est là  pour vous familiariser avec le logiciel et les instructions que vous allez lui envoyé.
+Et aussi pour vérifier que tout est bon pour le moment.
+
+Veillez à bien avoir votre plan de travail au centre de votre CNC.
+
+Entrez le G-code suivant (instruction) : G00 X10
+
+Votre broche se déplace vers la droite ? 
+Si oui, COOL
+
+Si non, vérifiez le bon branchement des fils de prototypage et que vous avez pas sauté d'étape. 
+
+ 
+
+
+
+
+
+
+
+
+
 --> $100, $101 and $102 – [X,Y,Z] steps/mm
 Pas de vis M8 : 
 http://www.abms.ca/Technique/Filetages_des_boulons.pdf
