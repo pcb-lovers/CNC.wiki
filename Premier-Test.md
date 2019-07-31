@@ -12,4 +12,28 @@ C'est pour ça que vous avez fait le branchement précèdent, lorsqu'il y aura c
 Dans "Pre-Run", sélectionné le pas de votre palpage.
 Puis cliqué sur "Auto-Fill.
 
+Mettez vos lunettes de protection.
+Allez dans "Run", puis cliquez sur "Run Test Probe", votre Z va descendre petit à petit jusqu'à qu'au moment où le contact se fera.
+Vous devriez avoir ça.
+
+
+
+
+
+
+
+
+
+Maintenant vous allez pouvoir cliquez sur "Run", le palpage va s’effectuer.
+Restez attentif, et si quelque chose vous paraît anormal, éteignez l'ensemble.
+Réessayer, en suivant les différentes étapes. 
+Si le problème persiste, dans "Pre-Run", mettez "Start Probing At" à 1 et "Max Negative Z" à -1.
+Réessayer.
+Si le problème est résolu, cela est dû aux fortes discontinuités sur votre PCB vierge.
+
+Maintenant que le palpage s'est correctement terminé, dans "Post-Run", cliqué sur "Send Auto-Levelled Gcode to Workspace". Grâce à cette étape le Gcode va "s'adapter" à votre PCB vierge.
+
+IL ne vous reste plus qu'à lancer votre Gcode, et espérer que tout se passe bien.  
+   
+
 
